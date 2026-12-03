@@ -7,24 +7,6 @@
 
 ---
 
-## CP1 Scope
-
-This repository implements **CP1 objectives only**:
-
-- **O1:** Document ingestion + intent dataset + baseline NLU/retrieval module (BGE-M3)
-- **O2:** Retrieval-augmented answering grounded in official admission circulars with citations
-
-### What is NOT included (CP2)
-
-❌ IndicTrans2 multilingual translation pipeline  
-❌ Long-circular summarisation  
-❌ WhatsApp integration  
-❌ Admin analytics dashboard  
-❌ Sentiment routing  
-❌ Production deployment  
-
----
-
 ## Architecture
 
 ```
